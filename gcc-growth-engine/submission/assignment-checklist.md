@@ -1,0 +1,19 @@
+# Final Assignment Submission Checklist — GCC Growth Engine
+
+Status key: `COMPLETE` | `PARTIAL` | `BLOCKED` | `USER ACTION REQUIRED`
+
+| # | Assignment Requirement | Status | Evidence & Notes |
+|---:|---|---|---|
+| 1 | **Growth Plan (≤ 3 pages)** covering outbound, inbound, gifting, events, valuable people, 1 new channel, priorities & 30-day plan | `COMPLETE` | [submission/growth-plan.md](growth-plan.md) (~850 words, print-ready ≤ 3 pages, zero fabricated metrics) |
+| 2 | **10–15 Real Researched Companies** with dynamic 60-day triggers | `COMPLETE` | **11** qualified verified multinational GCCs shortlisted in [researched-companies.csv](researched-companies.csv) & [research-evidence.md](research-evidence.md) (`24` total verified + `4` `needs_review` retained in `data/growth.db`) |
+| 3 | **Right Finance Decision-Makers & Source Evidence** | `COMPLETE` | **11 / 11 (`100%`)** verified named finance decision-makers across the final 11-company shortlist (**10** `high`-confidence, **1** `low`/manual-review official page; **0** placeholders in shortlist) |
+| 4 | **Reusable Research Workflow (Prompts, Skills & Pipeline)** | `COMPLETE` | Reusable prompts ([discovery.md](../prompts/discovery.md), [contact-discovery.md](../prompts/contact-discovery.md), [outreach.md](../prompts/outreach.md), [phase-01..07.md](../prompts/phase-07.md)), Claude skill ([SKILL.md](../.claude/skills/gcc-trigger-research/SKILL.md)), CLI (`app.discover`, `app.verify`, `app.people`, `app.score`, `app.outreach`), Mode A + Mode B support |
+| 5 | **5 Personalized First Touches Across ≥ 2 Channels** | `PARTIAL` | All 5 first touches (3 Email + 2 LinkedIn across **HSBC**, **Siemens**, **Zurich Insurance Group**, **Mars**, and **DSV** — 100% verified named recipients) are authored and `fact_check_status = passed`, kept unapproved (`generated`) awaiting explicit **User Approval** in [outreach-messages.md](outreach-messages.md) |
+| 6 | **1 Day-5 Follow-up** | `PARTIAL` | Draft #9 (`v2`, Zurich Insurance Group / Sandeep Dargar, `relative_timing_days=5`, linked to Draft #2) authored & `fact_check_status = passed`; awaiting explicit **User Approval** |
+| 7 | **1 Objection Reply ("We already use bank cards and Tally. We are fine.")** | `PARTIAL` | Draft #7 (Mars / Meghal Sheth, `email/objection`, zero unverified Tally integration claims) authored & `fact_check_status = passed`; awaiting explicit **User Approval** |
+| 8 | **Actual AI Mistake & Correction** | `COMPLETE` | Real Mode B misattribution catch (CMA CGM Pakistan vs India CFO), MUFG/Lowe's exclusions, pre-window exclusions, and live verifier fixes documented honestly in [docs/AI_ERROR_LOG.md](../docs/AI_ERROR_LOG.md) |
+| 9 | **Working Private Build (FastAPI + Dashboard + Audit/Exports)** | `COMPLETE` | Local-only `127.0.0.1:8000` FastAPI + 9-view Vanilla JS dashboard, 43 `/api/v1` endpoints, full regression test suite passing; kept private (`127.0.0.1` only) |
+| 10 | **Setup Instructions & Monthly Rerun Guide** | `COMPLETE` | [README.md](../README.md), [START_HERE.md](../START_HERE.md), [ARCHITECTURE.md](../docs/ARCHITECTURE.md), and [live-change-guide.md](live-change-guide.md) |
+| 11 | **Automated Mode A Live API Execution** | `BLOCKED` | `ANTHROPIC_API_KEY` and `GEMINI_API_KEY` are not configured in `.env`; live research executed via **Mode B** (`claude_assisted_import`) instead |
+| 12 | **Interactive Browser UI Check & Manual Outreach Approval** | `USER ACTION REQUIRED` | Open `http://127.0.0.1:8000/dashboard`, confirm the updated Overview (`11` named contacts), Companies, Contacts, and explicitly click **Approve Draft** on the 7 drafts |
+| 13 | **Five-Minute Video Recording & Link** | `USER ACTION REQUIRED` | Updated script prepared in [demo-script.md](demo-script.md); user records ≤ 5:00 video and pastes private link into the assignment submission form |

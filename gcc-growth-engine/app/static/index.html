@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GCC Growth Engine — Volopay Growth Intelligence</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+            <path d="M2 17l10 5 10-5" />
+            <path d="M2 12l10 5 10-5" />
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">GCC Growth Engine</div>
+          <div class="brand-sub">Volopay Local Workspace</div>
+        </div>
+      </div>
+
+      <div class="nav-section-label">Workspace</div>
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <button class="nav-item active" data-view="overview" type="button">Overview</button>
+        <button class="nav-item" data-view="discovery" type="button">Discovery &amp; Import</button>
+        <button class="nav-item" data-view="companies" type="button">Companies</button>
+        <button class="nav-item" data-view="verification" type="button">Verification</button>
+        <button class="nav-item" data-view="contacts" type="button">Contacts</button>
+        <button class="nav-item" data-view="outreach" type="button">Outreach</button>
+        <button class="nav-item" data-view="runs" type="button">Run History</button>
+        <button class="nav-item" data-view="exports" type="button">Exports</button>
+        <button class="nav-item" data-view="settings" type="button">Settings</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="local-pill">Local 127.0.0.1 • Drafts Only</div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="btn-icon mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+          <div>
+            <h1 class="page-title" id="page-title">Growth Overview</h1>
+            <div class="page-subtitle" id="page-subtitle">India GCC Intelligence &amp; Evidence Pipeline</div>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <span class="status-badge badge-neutral" id="cred-status-pill">Checking credentials...</span>
+          <button class="btn btn-primary" id="quick-new-research-btn" type="button">+ New Research</button>
+        </div>
+      </header>
+
+      <div id="active-job-banner" class="job-banner hidden" role="status" aria-live="polite"></div>
+      <div id="toast-region" class="toast-region" aria-live="polite"></div>
+
+      <main class="workspace" id="workspace" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modal-title" class="modal-title">Confirm Action</h2>
+        <button id="modal-close-btn" class="btn-icon" type="button" aria-label="Close dialog">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

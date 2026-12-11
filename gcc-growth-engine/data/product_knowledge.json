@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "source_policy": "Only claims grounded in the Volopay assignment brief or verified official documentation are approved for outreach.",
+  "capabilities": [
+    {
+      "id": "P1",
+      "key": "corporate_cards",
+      "name": "Corporate Cards",
+      "approved_statement": "Volopay provides corporate cards with spend controls for business teams.",
+      "source_ref": "volopay_assignment_brief_p1",
+      "verified": true
+    },
+    {
+      "id": "P2",
+      "key": "expense_management",
+      "name": "Employee Expense Management",
+      "approved_statement": "Volopay helps finance teams manage employee expenses in one workflow.",
+      "source_ref": "volopay_assignment_brief_p1",
+      "verified": true
+    },
+    {
+      "id": "P3",
+      "key": "vendor_payments",
+      "name": "Vendor Payments",
+      "approved_statement": "Volopay supports vendor payment workflows for finance teams.",
+      "source_ref": "volopay_assignment_brief_p1",
+      "verified": true
+    },
+    {
+      "id": "P4",
+      "key": "approval_workflows",
+      "name": "Approval Workflows",
+      "approved_statement": "Volopay supports approval workflows before company spend is released.",
+      "source_ref": "volopay_assignment_brief_p1",
+      "verified": true
+    },
+    {
+      "id": "P5",
+      "key": "accounting_integrations",
+      "name": "Accounting Connectivity",
+      "approved_statement": "Volopay connects spend workflows to accounting software (specific ERP/Tally compatibility is not claimed without separate verification).",
+      "source_ref": "volopay_assignment_brief_p1",
+      "verified": true
+    },
+    {
+      "id": "P6",
+      "key": "spend_visibility",
+      "name": "Spend Visibility",
+      "approved_statement": "Volopay helps finance teams maintain company spend visibility and control.",
+      "source_ref": "volopay_assignment_brief_p1",
+      "verified": true
+    },
+    {
+      "id": "U1",
+      "key": "direct_tally_integration",
+      "name": "Direct Tally Integration",
+      "approved_statement": "Direct Tally integration is unverified and excluded from outreach claims.",
+      "source_ref": "unverified",
+      "verified": false
+    }
+  ],
+  "disallowed_claim_patterns": [
+    "direct tally integration",
+    "native tally integration",
+    "integrates directly with tally",
+    "syncs directly with tally",
+    "connects directly to tally",
+    "replaces tally",
+    "rbi guaranteed",
+    "zero-fee guarantee"
+  ]
+}

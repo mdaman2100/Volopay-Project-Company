@@ -1,0 +1,7 @@
+fastapi==0.167.0
+uvicorn==0.56.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+httpx==0.29.0
+beautifulsoup4==4.15.0
+anthropic==0.125.0
